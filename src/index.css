@@ -1,0 +1,111 @@
+:root {
+  /* Core Colors */
+  --bg-primary: #f8f9fa;
+  /* Light Gray/White generic background */
+  --bg-secondary: #ffffff;
+  /* Pure white for cards/sections */
+  --text-primary: #212529;
+  /* Dark Gray/Black for text */
+  --text-secondary: #495057;
+
+  /* Status Colors */
+  --color-danger: #d32f2f;
+  /* Bright Red for Urgency/Alert */
+  --color-warning: #ff9800;
+  /* Amber/Orange */
+  --color-success: #2e7d32;
+  /* Green for Safety */
+  --color-info: #0277bd;
+  /* Bright Blue for Information */
+
+  /* Typography */
+  --font-family-base: 'Roboto', 'Arial', sans-serif;
+}
+
+/* Alert Banner Styles */
+.alert-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  margin: 1rem 0;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+}
+
+.alert-banner .alert-icon {
+  margin-right: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.alert-banner .alert-message {
+  flex: 1;
+}
+
+.alert-banner .alert-close {
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* Specific types */
+.alert-banner[data-type="critical"] {
+  background: var(--color-danger);
+}
+
+.alert-banner[data-type="advisory"] {
+  background: #ffb74d;
+}
+
+.alert-banner[data-type="info"] {
+  background: var(--color-info);
+}
+
+/* Local Status Banner */
+.location-banner {
+  display: flex;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  margin: 1rem 0;
+  border-radius: 8px;
+  background: #f1f3f5;
+  color: var(--text-primary);
+}
+
+.location-banner .icon {
+  margin-right: 0.5rem;
+}
+
+/* Base Utility Classes for Typography & Layout */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-top: 0;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Body and global styles */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-family-base);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
